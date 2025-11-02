@@ -1,0 +1,47 @@
+{
+  // Visit https://aka.ms/tsconfig to read more about this file
+  "compilerOptions": {
+    // File Layout
+    "rootDir": "./src", // file yang mau di compile
+    "outDir": "./dist", // file hasil compile
+
+    // Environment Settings
+    // See also https://aka.ms/tsconfig/module
+    "module": "es6", // browser support
+    "target": "es6", // versi javaScript yang dihasilkan
+    "types": [],
+    // For nodejs:
+    // "lib": ["esnext"],
+    "lib": ["ES2018", "DOM"], //  agar bisa finally di then, object dan array copy
+
+    // "types": ["node"],
+    // and npm install -D @types/node
+
+    // Other Outputs
+    "sourceMap": true,
+    "declaration": true,
+    "declarationMap": true,
+
+    // Stricter Typechecking Options
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+
+    // Style Options
+    // "noImplicitReturns": true,
+    // "noImplicitOverride": true,
+    // "noUnusedLocals": true,
+    // "noUnusedParameters": true,
+    // "noFallthroughCasesInSwitch": true,
+    // "noPropertyAccessFromIndexSignature": true,
+
+    // Recommended Options
+    "strict": true, // tidak membolehkan inputan null
+    "jsx": "react-jsx",
+    "verbatimModuleSyntax": true,
+    "isolatedModules": true,
+    "noUncheckedSideEffectImports": true,
+    "moduleDetection": "force",
+    "skipLibCheck": true,
+    "removeComments": true // * menghapus comment agar tidak ikut ter translate
+  }
+}

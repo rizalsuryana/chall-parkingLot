@@ -1,0 +1,15 @@
+{
+  "name": "chall-parkinglot",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node --loader ts-node/esm src/App.ts"
+  },
+  "author": "Rizal Suryana",
+  "license": "ISC",
+  "description": "Parking lot simulation using TypeScript",
+  "devDependencies": {
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
